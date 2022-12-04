@@ -8,3 +8,5 @@
 | Nicolás Gómez Barbosa    | n.gomezb2@uniandes.edu.co    |
 | Ivan Rodriguez           | ie.rodriguez@uniandes.edu.co |
 | Camilo Tafur Cubillos    | dc.tafur10@uniandes.edu.co   |
+
+Los puntos de la entrega se encuentran descritos en el README principal
